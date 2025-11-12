@@ -1,0 +1,311 @@
+{
+  "categories": [
+    { "id": 1, "name": "Dog Food", "image": "https://img.icons8.com/?size=48&id=20903&format=png" },
+    { "id": 2, "name": "Cat Food", "image": "https://img.icons8.com/?size=48&id=ZGYXhUYK9ciX&format=png" },
+    { "id": 3, "name": "Supplements", "image": "https://img.icons8.com/?size=64&id=PPdxdXbJ4yU7&format=png" },
+    { "id": 4, "name": "Toys", "image": "https://img.icons8.com/?size=80&id=pFcTvhcsdrpq&format=png" },
+    { "id": 5, "name": "Grooming", "image": "https://img.icons8.com/?size=80&id=6Dmipa5Hf5BB&format=png" }
+  ],
+  "specialDeals": [
+    {
+      "id": 101,
+      "name": "Premium Dog Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAhY9Qre8pE3HeF2p-TDMuIYYlePEzMcSUhQ&s",
+      "price": 499,
+      "rating": 4.5,
+      "description": "High-quality dog food for all breeds.Rich in protein and essential nutrients.Supports healthy digestion.Promotes shiny coat and strong bones.Ideal for daily feeding."
+    },
+    {
+      "id": 102,
+      "name": "Cat Crunchies",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0lS9R5TF1cXW1kRz6ADvPjl762HaAwLlRNg&s",
+      "price": 299,
+      "rating": 4.2,
+      "description": "Crunchy treats for cats of all ages.\nMade with real chicken.\nSupports dental health.\nBoosts energy and activity.\nPerfect for training or snacking."
+    },
+    {
+      "id": 103,
+      "name": "Fish Oil Supplement",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7anMYxR3eTsVlEioBnXyDyi7JTdWxhxESbQ&s",
+      "price": 199,
+      "rating": 4.7,
+      "description": "Rich in Omega-3 fatty acids.\nSupports heart and brain health.\nEnhances coat shine and skin condition.\nEasy to mix with food.\nDaily supplement for pets."
+    },
+    {
+      "id": 104,
+      "name": "Chew Toy Bone",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToiosj4A1d8DiYQ9QyPNfPTqOCUjgO4J5mLw&s",
+      "price": 150,
+      "rating": 4.3,
+      "description": "Durable chew toy for dogs.\nHelps clean teeth and gums.\nSafe and non-toxic material.\nKeeps pets entertained.\nPerfect for indoor and outdoor play."
+    },
+    {
+      "id": 105,
+      "name": "Cat Scratching Toy",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAG3VkPCHoUa_UydClw9gW3-Pe2wLjyOfuwQ&s",
+      "price": 350,
+      "rating": 4.6,
+      "description": "Interactive scratching toy for cats.\nPrevents furniture damage.\nMade from durable material.\nEncourages physical activity.\nFun and engaging for indoor cats."
+    },
+    {
+      "id": 106,
+      "name": "Pet Grooming Kit",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJc103MRr6zX-RcyXqYkSDEupBc0RxiaQE5A&s",
+      "price": 650,
+      "rating": 4.8,
+      "description": "Complete grooming kit for pets.\nIncludes comb, brush, and scissors.\nKeeps coat clean and tangle-free.\nSafe for all fur types.\nPerfect for regular home grooming."
+    }
+  ],
+  "products": {
+    "dog_food": [
+      {
+        "id": 201,
+        "name": "Premium Dog Biscuits",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsMn64UJ6oqj_8kgqRCIFnLoSJH98yG1DSYQ&s",
+        "price": 250,
+        "rating": 4.5,
+        "description": "Crunchy biscuits for daily snacking.\nRich in essential nutrients.\nSupports healthy teeth and gums.\nBoosts energy for active dogs.\nSuitable for all dog breeds."
+      },
+      {
+        "id": 202,
+        "name": "Healthy Puppy Food",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRIDUgDq9DZTSx4Gk7V2tf6whSuMPVXa0K5w&s",
+        "price": 400,
+        "rating": 4.6,
+        "description": "Nutritious food for growing puppies.\nSupports strong bones and teeth.\nRich in protein for muscle development.\nPromotes healthy digestion.\nIdeal for daily feeding."
+      },
+      {
+        "id": 203,
+        "name": "Grain-Free Dog Food",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlWWqzFtv5ZeFeh3ZfqAbE1sAMGl4IncJIsA&s",
+        "price": 550,
+        "rating": 4.7,
+        "description": "Grain-free formula for sensitive dogs.\nHigh in protein and vitamins.\nSupports healthy skin and coat.\nEasily digestible ingredients.\nPerfect for daily meals."
+      },
+      {
+        "id": 204,
+        "name": "Chicken Flavor Dog Food",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH7_ZNeJZlW4r3vbLHLKiIqoa3gitFR-i0tQ&s",
+        "price": 380,
+        "rating": 4.4,
+        "description": "Delicious chicken-flavored kibble.\nPacked with essential nutrients.\nSupports muscle growth and energy.\nPromotes healthy digestion.\nLoved by dogs of all ages."
+      },
+      {
+        "id": 205,
+        "name": "Dry Dog Food Pack",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfJgNja1HSO63VbUzUyloYJtinnaAe45241w&s",
+        "price": 420,
+        "rating": 4.5,
+        "description": "Convenient dry dog food pack.\nBalanced nutrition for all dogs.\nPromotes dental health.\nSupports overall well-being.\nEasy to store and serve."
+      },
+      {
+        "id": 206,
+        "name": "Organic Dog Treats",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKSQrLSfQXYDdUm-Gax1hHR8SMTuhJlKrVqQ&s",
+        "price": 260,
+        "rating": 4.6,
+        "description": "Healthy organic treats for dogs.\nMade from natural ingredients.\nSupports digestion and energy.\nGreat for training rewards.\nSafe and tasty for daily use."
+      }
+    ],
+    "cat_food": [
+      {
+        "id": 301,
+        "name": "Cat Tuna Pack",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqbNSjx8Uy7Sq48A6XVs6r2yIggrYzi5ZBeA&s",
+        "price": 200,
+        "rating": 4.3,
+        "description": "Delicious tuna-flavored meals.\nRich in protein for muscle health.\nSupports healthy digestion.\nPromotes shiny and healthy coat.\nPerfect for adult cats."
+      },
+      {
+        "id": 302,
+        "name": "Salmon Dry Cat Food",
+        "image": "https://cdn.pixabay.com/photo/2016/09/21/11/49/cat-food-1687675_960_720.jpg",
+        "price": 350,
+        "rating": 4.4,
+        "description": "Crunchy salmon-flavored kibble.\nFull of essential vitamins.\nSupports heart and eye health.\nMaintains strong bones and teeth.\nIdeal for daily feeding."
+      },
+      {
+        "id": 303,
+        "name": "Chicken Cat Meal",
+        "image": "https://cdn.pixabay.com/photo/2015/09/17/14/05/cat-food-942450_960_720.jpg",
+        "price": 280,
+        "rating": 4.5,
+        "description": "Tasty chicken-flavored meal.\nHigh in protein for growth.\nSupports energy and vitality.\nPromotes healthy fur and skin.\nSuitable for all adult cats."
+      },
+      {
+        "id": 304,
+        "name": "Dry Cat Kibble",
+        "image": "https://cdn.pixabay.com/photo/2017/01/23/20/17/cat-food-2006789_960_720.jpg",
+        "price": 320,
+        "rating": 4.6,
+        "description": "Balanced dry kibble for cats.\nRich in vitamins and minerals.\nSupports dental health.\nEasily digestible for all ages.\nGreat for daily nutrition."
+      },
+      {
+        "id": 305,
+        "name": "Fish & Rice Cat Food",
+        "image": "https://cdn.pixabay.com/photo/2017/01/31/16/41/cat-food-2022346_960_720.jpg",
+        "price": 340,
+        "rating": 4.5,
+        "description": "Combination of fish and rice.\nEasy to digest and tasty.\nSupports overall health and growth.\nMaintains energy levels.\nIdeal for sensitive stomachs."
+      },
+      {
+        "id": 306,
+        "name": "Organic Cat Treats",
+        "image": "https://cdn.pixabay.com/photo/2015/03/26/09/54/cat-food-691531_960_720.jpg",
+        "price": 230,
+        "rating": 4.4,
+        "description": "Healthy organic cat treats.\nMade from natural ingredients.\nSupports digestion and energy.\nPerfect for training rewards.\nSafe and tasty for daily use."
+      }
+    ],
+    "supplements": [
+      {
+        "id": 401,
+        "name": "Omega 3 Capsules",
+        "image": "https://cdn.pixabay.com/photo/2017/05/23/20/03/oil-2340774_960_720.jpg",
+        "price": 220,
+        "rating": 4.7,
+        "description": "Supports heart and joint health.\nRich in essential fatty acids.\nPromotes shiny coat and skin.\nBoosts immune system.\nIdeal for all pets."
+      },
+      {
+        "id": 402,
+        "name": "Multivitamin Tablets",
+        "image": "https://cdn.pixabay.com/photo/2017/01/20/12/44/vitamins-1993572_960_720.jpg",
+        "price": 300,
+        "rating": 4.5,
+        "description": "Provides essential vitamins and minerals.\nSupports overall wellness.\nBoosts energy and vitality.\nPromotes healthy fur and skin.\nPerfect daily supplement."
+      },
+      {
+        "id": 403,
+        "name": "Calcium Chewies",
+        "image": "https://cdn.pixabay.com/photo/2017/07/20/21/02/calcium-2523394_960_720.jpg",
+        "price": 280,
+        "rating": 4.6,
+        "description": "Strengthens bones and teeth.\nTasty and chewable tablets.\nSupports growth and development.\nRich in essential nutrients.\nIdeal for young and adult pets."
+      },
+      {
+        "id": 404,
+        "name": "Iron Syrup",
+        "image": "https://cdn.pixabay.com/photo/2015/03/24/04/23/medicine-684336_960_720.jpg",
+        "price": 260,
+        "rating": 4.4,
+        "description": "Boosts red blood cell production.\nSupports healthy metabolism.\nPrevents iron deficiency.\nEasily digestible syrup form.\nSuitable for pets of all ages."
+      },
+      {
+        "id": 405,
+        "name": "Probiotic Powder",
+        "image": "https://cdn.pixabay.com/photo/2017/01/10/19/05/probiotic-1969547_960_720.jpg",
+        "price": 240,
+        "rating": 4.5,
+        "description": "Supports gut health and digestion.\nContains beneficial bacteria.\nBoosts immunity naturally.\nMix easily with pet food.\nPerfect for sensitive stomachs."
+      },
+      {
+        "id": 406,
+        "name": "Vitamin D Drops",
+        "image": "https://cdn.pixabay.com/photo/2017/09/05/20/44/vitamins-2719061_960_720.jpg",
+        "price": 310,
+        "rating": 4.7,
+        "description": "Supports bone health and growth.\nEnhances calcium absorption.\nBoosts immune system.\nEasy-to-administer drops.\nIdeal for daily supplementation."
+      }
+    ],
+    "toys": [
+      {
+        "id": 501,
+        "name": "Squeaky Ball",
+        "image": "https://cdn.pixabay.com/photo/2017/07/31/11/21/dog-toy-2566066_960_720.jpg",
+        "price": 120,
+        "rating": 4.2,
+        "description": "Fun squeaky ball for pets.\nEncourages active play.\nDurable and safe material.\nStimulates mental activity.\nPerfect for indoor and outdoor games."
+      },
+      {
+        "id": 502,
+        "name": "Rope Toy",
+        "image": "https://cdn.pixabay.com/photo/2017/08/07/23/30/dog-toy-2604346_960_720.jpg",
+        "price": 180,
+        "rating": 4.3,
+        "description": "Durable rope for tug-of-war.\nPromotes dental health.\nSafe for chewing and biting.\nEngages pets for long periods.\nGreat for interactive play."
+      },
+      {
+        "id": 503,
+        "name": "Frisbee Disc",
+        "image": "https://cdn.pixabay.com/photo/2014/12/02/22/41/frisbee-554353_960_720.jpg",
+        "price": 150,
+        "rating": 4.5,
+        "description": "Lightweight frisbee for fetch.\nEncourages outdoor exercise.\nSafe and durable material.\nImproves pet agility.\nFun for dogs of all sizes."
+      },
+      {
+        "id": 504,
+        "name": "Plush Toy Dog",
+        "image": "https://cdn.pixabay.com/photo/2017/09/16/20/25/plush-toy-2757703_960_720.jpg",
+        "price": 200,
+        "rating": 4.4,
+        "description": "Soft plush toy for cuddling.\nSafe for chewing and playing.\nProvides comfort and security.\nEncourages interactive play.\nPerfect for indoor use."
+      },
+      {
+        "id": 505,
+        "name": "Chew Stick",
+        "image": "https://cdn.pixabay.com/photo/2017/08/30/21/42/dog-2698096_960_720.jpg",
+        "price": 140,
+        "rating": 4.6,
+        "description": "Tasty chew stick for pets.\nPromotes dental hygiene.\nLong-lasting and safe.\nHelps reduce boredom.\nIdeal for daily chewing sessions."
+      },
+      {
+        "id": 506,
+        "name": "Interactive Ball",
+        "image": "https://cdn.pixabay.com/photo/2017/06/07/18/58/ball-2388394_960_720.jpg",
+        "price": 210,
+        "rating": 4.5,
+        "description": "Engaging ball for interactive play.\nEncourages physical activity.\nDurable and pet-safe.\nImproves coordination.\nGreat for solo or group play."
+      }
+    ],
+    "grooming": [
+      {
+        "id": 601,
+        "name": "Pet Shampoo",
+        "image": "https://cdn.pixabay.com/photo/2016/07/27/03/34/dog-1544899_960_720.jpg",
+        "price": 300,
+        "rating": 4.6,
+        "description": "Gentle shampoo for pets.\nCleans and nourishes fur.\nMaintains healthy skin.\nLeaves coat shiny and soft.\nSuitable for all breeds."
+      },
+      {
+        "id": 602,
+        "name": "Pet Hair Brush",
+        "image": "https://cdn.pixabay.com/photo/2016/07/13/08/31/brush-1514993_960_720.jpg",
+        "price": 150,
+        "rating": 4.4,
+        "description": "Ergonomic brush for grooming.\nRemoves loose hair and dirt.\nPrevents tangles and mats.\nPromotes blood circulation.\nComfortable for daily use."
+      },
+      {
+        "id": 603,
+        "name": "Nail Clipper",
+        "image": "https://cdn.pixabay.com/photo/2016/03/27/21/16/nail-1282240_960_720.jpg",
+        "price": 180,
+        "rating": 4.5,
+        "description": "Safe nail clipper for pets.\nPrevents overgrowth and splitting.\nErgonomic design for control.\nEasy and precise trimming.\nIdeal for home grooming."
+      },
+      {
+        "id": 604,
+        "name": "Fur Comb",
+        "image": "https://cdn.pixabay.com/photo/2017/05/12/16/53/comb-2307087_960_720.jpg",
+        "price": 200,
+        "rating": 4.3,
+        "description": "Removes tangles and loose fur.\nPromotes smooth and shiny coat.\nGentle on pet skin.\nSuitable for all hair types.\nEasy to use daily."
+      },
+      {
+        "id": 605,
+        "name": "Ear Cleaner",
+        "image": "https://cdn.pixabay.com/photo/2017/01/17/15/44/cleaner-1989561_960_720.jpg",
+        "price": 170,
+        "rating": 4.5,
+        "description": "Cleans pet ears safely.\nPrevents infections and wax buildup.\nEasy-to-use dropper.\nGentle and effective formula.\nSafe for regular use."
+      },
+      {
+        "id": 606,
+        "name": "Pet Towel",
+        "image": "https://cdn.pixabay.com/photo/2016/07/17/18/32/towel-1523110_960_720.jpg",
+        "price": 220,
+        "rating": 4.4,
+        "description": "Soft towel for drying pets.\nAbsorbs water quickly.\nGentle on skin and fur.\nDurable and long-lasting.\nPerfect for bath and outdoor use."
+      }
+    ]
+  }
+}
